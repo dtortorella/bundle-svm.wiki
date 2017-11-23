@@ -6,5 +6,7 @@
 # Support vector machines
 * Bernhard Schölkopf, Alexander J. Smola, Robert C. Williamson, Peter L. Bartlett (2000). _New Support Vector Algorithms._ Neural Computation, 12, 1207-1245. [🔗](https://pdfs.semanticscholar.org/bc8a/7596ef87bbbdc070644401f9ac4a4d2a7919.pdf)
 
+* Pai-Hsuen Chen, Chih-Jen Lin, Bernhard Schölkopf (2005). _A tutorial on ν-support vector machines._ Applied Stochastic Models in Business and Industry, 21(2), 111–136. [🔗](http://is.tuebingen.mpg.de/fileadmin/user_upload/files/publications/pdf3353.pdf)
+
 # Bayesian optimization
 * Bobak Shahriari, Kevin Swersky, Ziyu Wang, Ryan P. Adams, Nando de Freitas (2016). _Taking the Human Out of the Loop: A Review of Bayesian Optimization._  Proceedings of the IEEE, 104(1), 148-175. [🔗](http://ieeexplore.ieee.org/document/7352306/)

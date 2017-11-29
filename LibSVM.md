@@ -3,4 +3,5 @@
 * open the contained `matlab` subfolder in matlab console (or commandline)
 * edit the makefile `MATLABDIR` variable into your matlab installation folder path
 * execute `make` command in matlab console (or command line)
-* copy the `.mex*` files in the desired working directory (or add the path to MATLAB paths using `addpath('path')`
+* copy the `.mex*` files in the desired directory (and add the path to MATLAB paths using `addpath('path')` if differs from the current working directory)
+* rename `svmpredict` and `svmtrain` in `libsvmpredict` and `libsvmtrain` in oder to avoid conflicts with standard libs

@@ -1,6 +1,8 @@
 #  Bundle methods
 * Alexander J. Smola, S. V. N. Vishwanathan, Quoc V. Le (2007). _Bundle Methods for Machine Learning._ Proceedings of the 20th International Conference on Neural Information Processing Systems (NIPS'07), 1377-1384. [🔗](https://papers.nips.cc/paper/3230-bundle-methods-for-machine-learning.pdf)
 
+* Choon Hui Teo, S. V. N. Vishwanthan, Alex J. Smola, Quoc V. Le (2010). _Bundle Methods for Regularized Risk Minimization._ Journal of Machine Learning Research, 11(1), 311−365. [🔗](http://www.jmlr.org/papers/volume11/teo10a/teo10a.pdf)
+
 * Marko Mäkelä (2002). _Survey of Bundle Methods for Nonsmooth Optimization._ Optimization Methods and Software, 17(1), 1-29. [🔗](http://www.tandfonline.com/doi/abs/10.1080/10556780290027828)
 
 # Support vector machines
